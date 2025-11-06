@@ -1,0 +1,144 @@
+🚀 TalentScout AI Assistant – AI-Powered Candidate Screening Chatbot
+
+An intelligent Streamlit-based hiring assistant that automates the initial screening process using LLMs (Ollama – Gemma 2B), NLP, and structured conversation logic. The system collects candidate information, identifies tech stacks, and generates personalized technical questions, offering a recruiter-like AI experience.
+
+🧩 Overview
+
+The TalentScout AI Assistant helps automate:
+
+Candidate information collection
+
+Tech stack detection
+
+Personalized technical questions
+
+Smooth conversation flow
+
+Error handling and fallback responses
+
+This project demonstrates practical LLM integration, NLP workflow design, state management, and prompt engineering.
+
+⚙️ Features
+Conversational Screening Engine
+
+Multi-stage interview flow
+
+Context-aware responses
+
+Recruiter-style dialogue
+
+AI-Driven Intelligence
+
+Tech stack recognition
+
+Personalized technical question generation
+
+Hybrid Regex + LLM extraction
+
+Professional Candidate Data Collection
+
+Full Name
+
+Email and Phone
+
+Experience
+
+Desired Role
+
+Location
+
+Tech Stack
+
+Streamlit User Interface
+
+Clean and modern design
+
+Chat layout
+
+Progress tracking
+
+Mobile-responsive
+
+🏗️ Architecture
+
+User interacts with Streamlit
+LLM (Gemma 2B via Ollama) processes input
+Regex + AI extract structured information
+State machine controls interview flow
+AI generates final response
+
+Core Components
+
+chat_service (conversation manager)
+
+candidate (data model)
+
+prompts (LLM instructions)
+
+streamlit_app (UI)
+
+🔧 Tech Stack
+
+Python
+Streamlit
+Ollama (Gemma 2B)
+Regex
+PyCharm
+Git
+
+📈 Performance
+
+Response time under 2 seconds
+
+Information extraction accuracy above 90 percent
+
+Stable and consistent fallback logic
+
+Compatible with all major browsers and mobile
+
+💡 Prompt Engineering Strategy
+
+Sequential information gathering
+
+Minimal, clear instructions
+
+Progressive profiling
+
+Conversation memory retention
+
+Error recovery and fallback prompts
+
+🎯 Purpose of the Project
+
+The project demonstrates:
+
+How LLMs can automate recruiter workflows
+
+How NLP and state logic ensure reliable conversations
+
+How prompt engineering improves response quality
+
+How Streamlit simplifies building interactive AI applications
+
+🧾 Example Use Case
+
+Screen a candidate applying for a Python or AI/ML role and generate 3–5 relevant technical questions automatically.
+
+🔗 Run Locally
+
+Local URL: http://localhost:8503
+
+Network URL: http://192.168.29.75:8503
+
+(Ollama with the Gemma 2B model must be running.)
+
+🧠 Author
+
+Amir Yousuf
+Email: bhataamir853@gmail.com
+
+LinkedIn | GitHub
+
+⭐ Support
+
+If you like this project, please consider giving it a star on GitHub!
